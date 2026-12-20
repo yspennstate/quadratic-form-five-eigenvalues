@@ -78,7 +78,7 @@ Theorem~\ref{thm:decay} shows that
 for every $\ell\ge1$ with $E_\ell(M)>0$ and every $t\ne0$, uniformly in the rest of $A$, in $b$, $c$ and in the laws of the $X_i$; for $\ell=3$ Fourier inversion bounds the density. Proposition~\ref{prop:signs} supplies the crossing volume. For a diagonal matrix $D$ of random signs, $A-DAD$ is twice the off-diagonal block part of $A$ for the partition defined by the signs, and that part has the singular values of $A_{I,J}$, each twice. Compressed to $2m-1$ eigenvectors of $A$, the identity leaves the diagonal matrix of their eigenvalues, perturbed by an error whose mean square over the signs is small; so $2m-1$ eigenvalues give $m$ singular values of one block, and five give three.
 
 \subsection*{Related work}
-Banks, Garza Vargas, Kulkarni and Srivastava \cite[Theorem~2.1]{BGKS} bound densities of bilinear forms $\mathbf X^T Z\mathbf Y+\mathbf X^TU+V^T\mathbf Y+W$ in independent random matrices with bounded entry densities; for symmetric $A$ the blocks $A_{I,I}$ and $A_{J,J}$ add quadratic terms, which Section~\ref{sec:decay} tolerates. For linear forms, $a\cdot X$ with $\abs a=1$ has density at most $\sqrt2\,K$ by Rogozin's inequality \cite{Rogozin} and Ball's bound for cube sections \cite{Ball}; projections of higher rank are treated in \cite{RV,LPP}. The geometric Brascamp--Lieb inequality is due to Ball \cite{Ball} and Barthe \cite{Barthe}, and the heat-flow proof of Section~\ref{sec:proj} follows \cite{CLL,BCCT}. Small-ball bounds for polynomials go back to Carbery and Wright \cite{CW}, Costello, Tao and Vu \cite{CTV} treat quadratic forms in discrete variables, and the random sign step is the basic move of decoupling \cite{DG}. Quadratic forms in independent variables whose matrix has several large eigenvalues arise in the Wegner estimates of Erd\H{o}s, Schlein and Yau \cite{ESY} and of Maltsev and Schlein \cite{MS} for Wigner matrices, which are proved under regularity assumptions on the density of the entries. Herry, Malicet and Poly \cite{HMP} study the regularity of the law of a quadratic form in independent identically distributed variables that are smooth functions of a Gaussian variable, in terms of spectral quantities.
+Banks, Garza Vargas, Kulkarni and Srivastava \cite[Theorem~2.1]{BGKS} bound densities of bilinear forms $\mathbf X^T Z\mathbf Y+\mathbf X^TU+V^T\mathbf Y+W$ in independent random matrices with bounded entry densities; for symmetric $A$ the blocks $A_{I,I}$ and $A_{J,J}$ add quadratic terms, which Section~\ref{sec:decay} tolerates. For linear forms, $a\cdot X$ with $\abs a=1$ has density at most $\sqrt2\,K$ by Rogozin's inequality \cite{Rogozin} and Ball's bound for cube sections \cite{Ball}; projections of higher rank are treated in \cite{RV,LPP}. The geometric Brascamp--Lieb inequality is due to Ball \cite{Ball} and Barthe \cite{Barthe}, and the heat-flow proof of Section~\ref{sec:proj} follows \cite{CLL,BCCT}. Small-ball bounds for polynomials go back to Carbery and Wright \cite{CW}, Costello, Tao and Vu \cite{CTV} treat quadratic forms in discrete variables, and the random sign step is the basic move of decoupling \cite{DG}. Quadratic forms in independent variables whose matrix has several large eigenvalues arise in the Wegner estimates of Erd\H{o}s, Schlein and Yau \cite{ESY} and of Maltsev and Schlein \cite{MS} for Wigner matrices, which are proved under regularity assumptions on the density of the entries. Herry, Malicet and Poly \cite{HMP} study the regularity of the law of a quadratic form in independent identically distributed variables that are smooth functions of a Gaussian variable, in terms of spectral quantities. For Gaussian variables, the density of a weighted sum of chi-square variables is bounded through the leading weights by G\"otze, Naumov, Spokoiny and Ulyanov \cite{GNSU} and by Bobkov, Naumov and Ulyanov \cite{BNU}, and Choudhary and Kuchibhotla \cite{CK} bound the L\'evy concentration function of Gaussian quadratic forms with weights of both signs; in the present paper only a bound on the densities of the coordinates is assumed. Vershynin \cite{V} bounds small ball probabilities of quadratic forms by decoupling, in his work on the invertibility of symmetric random matrices.
 
 Section~\ref{sec:prelim} collects preliminaries, Section~\ref{sec:proj} proves the projection bounds, Section~\ref{sec:decay} proves Theorem~\ref{thm:decay}, Section~\ref{sec:pivots} treats one and two coordinates, Section~\ref{sec:signs} contains the random sign argument, and Section~\ref{sec:proof} proves Theorem~\ref{thm:main}.
 
@@ -725,15 +725,21 @@ The author directed a group of AI agents, OpenAI Codex and ChatGPT and Anthropic
 
 \bibitem{BCCT} J.~Bennett, A.~Carbery, M.~Christ and T.~Tao, \emph{The Brascamp--Lieb inequalities: finiteness, structure and extremals}, Geom. Funct. Anal. 17 (2008), 1343--1415.
 
+\bibitem{BNU} S.~G.~Bobkov, A.~A.~Naumov and V.~V.~Ulyanov, \emph{Two-sided inequalities for the density function's maximum of weighted sum of chi-square variables}, arXiv:2012.10747.
+
 \bibitem{CW} A.~Carbery and J.~Wright, \emph{Distributional and $L^q$ norm inequalities for polynomials over convex bodies in $\R^n$}, Math. Res. Lett. 8 (2001), 233--248.
 
 \bibitem{CLL} E.~A.~Carlen, E.~H.~Lieb and M.~Loss, \emph{A sharp analog of Young's inequality on $S^N$ and related entropy inequalities}, J. Geom. Anal. 14 (2004), 487--520.
+
+\bibitem{CK} A.~Choudhary and A.~K.~Kuchibhotla, \emph{On the L\'evy concentration function of Gaussian quadratic forms with applications to second order U-statistics}, arXiv:2606.25441.
 
 \bibitem{CTV} K.~P.~Costello, T.~Tao and V.~Vu, \emph{Random symmetric matrices are almost surely nonsingular}, Duke Math. J. 135 (2006), 395--413.
 
 \bibitem{DG} V.~H.~de la Pe\~na and E.~Gin\'e, \emph{Decoupling: From Dependence to Independence}, Probability and its Applications, Springer, New York, 1999.
 
 \bibitem{ESY} L.~Erd\H{o}s, B.~Schlein and H.-T.~Yau, \emph{Wegner estimate and level repulsion for Wigner random matrices}, Int. Math. Res. Not. IMRN 2010, no.~3, 436--479.
+
+\bibitem{GNSU} F.~G\"otze, A.~Naumov, V.~Spokoiny and V.~Ulyanov, \emph{Large ball probabilities, Gaussian comparison and anti-concentration}, Bernoulli 25 (2019), no.~4A, 2538--2563.
 
 \bibitem{HMP} R.~Herry, D.~Malicet and G.~Poly, \emph{Regularity of laws via Dirichlet forms: application to quadratic forms in independent and identically distributed random variables}, arXiv:2303.09488.
 
@@ -744,6 +750,8 @@ The author directed a group of AI agents, OpenAI Codex and ChatGPT and Anthropic
 \bibitem{Rogozin} B.~A.~Rogozin, \emph{An estimate for the maximum of the convolution of bounded densities}, Theory Probab. Appl. 32 (1987), 48--56.
 
 \bibitem{RV} M.~Rudelson and R.~Vershynin, \emph{Small ball probabilities for linear images of high-dimensional distributions}, Int. Math. Res. Not. IMRN 2015, no.~19, 9594--9617.
+
+\bibitem{V} R.~Vershynin, \emph{Invertibility of symmetric random matrices}, Random Structures Algorithms 44 (2014), no.~2, 135--182.
 
 \end{thebibliography}
 
