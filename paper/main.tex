@@ -71,7 +71,11 @@ If $A$ has no pivot, all entries of $A$ are small. For a partition $[n]=I\sqcup 
 \[
 E_\ell(M)=\sum_{\substack{S\subset I,\ T\subset J\\ \abs S=\abs T=\ell}}\det(M_{S,T})^2=e_\ell(MM^T).
 \]
-Theorem~\ref{thm:decay} shows $\abs{\E e^{itQ}}^2\le(\sqrt2\,\pi e)^\ell(\ell^\ell/\ell!)^{1/2}E_\ell(M)^{-1/2}\abs t^{-\ell}$ for every $\ell\ge1$ with $E_\ell(M)>0$ and every $t\ne0$, uniformly in the rest of $A$, in $b$, $c$ and in the laws of the $X_i$; for $\ell=3$ Fourier inversion bounds the density. Proposition~\ref{prop:signs} supplies the crossing volume. For a diagonal matrix $D$ of random signs, $A-DAD$ is twice the off-diagonal block part of $A$ for the partition defined by the signs, and that part has the singular values of $A_{I,J}$, each twice. Compressed to $2m-1$ eigenvectors of $A$, the identity leaves the diagonal matrix of their eigenvalues, perturbed by an error whose mean square over the signs is small; so $2m-1$ eigenvalues give $m$ singular values of one block, and five give three.
+Theorem~\ref{thm:decay} shows that
+\[
+\abs{\E e^{itQ}}^2\le(\sqrt2\,\pi e)^\ell(\ell^\ell/\ell!)^{1/2}E_\ell(M)^{-1/2}\abs t^{-\ell}
+\]
+for every $\ell\ge1$ with $E_\ell(M)>0$ and every $t\ne0$, uniformly in the rest of $A$, in $b$, $c$ and in the laws of the $X_i$; for $\ell=3$ Fourier inversion bounds the density. Proposition~\ref{prop:signs} supplies the crossing volume. For a diagonal matrix $D$ of random signs, $A-DAD$ is twice the off-diagonal block part of $A$ for the partition defined by the signs, and that part has the singular values of $A_{I,J}$, each twice. Compressed to $2m-1$ eigenvectors of $A$, the identity leaves the diagonal matrix of their eigenvalues, perturbed by an error whose mean square over the signs is small; so $2m-1$ eigenvalues give $m$ singular values of one block, and five give three.
 
 \subsection*{Related work}
 Banks, Garza Vargas, Kulkarni and Srivastava \cite[Theorem~2.1]{BGKS} bound densities of bilinear forms $\mathbf X^T Z\mathbf Y+\mathbf X^TU+V^T\mathbf Y+W$ in independent random matrices with bounded entry densities; for symmetric $A$ the blocks $A_{I,I}$ and $A_{J,J}$ add quadratic terms, which Section~\ref{sec:decay} tolerates. For linear forms, $a\cdot X$ with $\abs a=1$ has density at most $\sqrt2\,K$ by Rogozin's inequality \cite{Rogozin} and Ball's bound for cube sections \cite{Ball}; projections of higher rank are treated in \cite{RV,LPP}. The geometric Brascamp--Lieb inequality is due to Ball \cite{Ball} and Barthe \cite{Barthe}, and the heat-flow proof of Section~\ref{sec:proj} follows \cite{CLL,BCCT}. Small-ball bounds for polynomials go back to Carbery and Wright \cite{CW}, Costello, Tao and Vu \cite{CTV} treat quadratic forms in discrete variables, and the random sign step is the basic move of decoupling \cite{DG}.
@@ -268,7 +272,11 @@ Let $m\ge1$, let $w$ be a probability distribution on the $m$-element subsets of
 \end{lemma}
 
 \begin{proof}
-If $w_T>0$ then $\alpha_i\ge w_T>0$ for every $i\in T$, and $\sum_i\alpha_i\log\alpha_i=\sum_Tw_T\sum_{i\in T}\log\alpha_i$, the sums running over sets with $w_T>0$. Hence the left side equals $\sum_{w_T>0}w_T\log\bigl(\prod_{i\in T}\alpha_i/w_T\bigr)$, which by concavity of the logarithm is at most $\log\sum_T\prod_{i\in T}\alpha_i$. In the expansion of $(\sum_i\alpha_i)^m$ each product $\prod_{i\in T}\alpha_i$ with $\abs T=m$ occurs $m!$ times and all other terms are nonnegative, so $\sum_T\prod_{i\in T}\alpha_i\le(\sum_i\alpha_i)^m/m!=m^m/m!$, because $\sum_i\alpha_i=m$.
+If $w_T>0$ then $\alpha_i\ge w_T>0$ for every $i\in T$, and $\sum_i\alpha_i\log\alpha_i=\sum_Tw_T\sum_{i\in T}\log\alpha_i$, the sums running over sets with $w_T>0$. Hence the left side equals
+\[
+\sum_{w_T>0}w_T\log\Bigl(\prod_{i\in T}\alpha_i/w_T\Bigr),
+\]
+which by concavity of the logarithm is at most $\log\sum_T\prod_{i\in T}\alpha_i$. In the expansion of $(\sum_i\alpha_i)^m$ each product $\prod_{i\in T}\alpha_i$ with $\abs T=m$ occurs $m!$ times and all other terms are nonnegative, so $\sum_T\prod_{i\in T}\alpha_i\le(\sum_i\alpha_i)^m/m!=m^m/m!$, because $\sum_i\alpha_i=m$.
 \end{proof}
 
 \begin{lemma}\label{lem:hub}
@@ -319,7 +327,7 @@ By Lemma~\ref{lem:projection}(b), $Y$ has a density $p_Y\le e^{k/2}\Theta(H)^{-1
 \[
 \norm{\nu_x*\rho_j}_2^2=\int_{\R^H}\Bigl\lvert\E\bigl[e^{itR(x,X_J)}\rho_j(y-Y)\bigr]\Bigr\rvert^2\dd y
 \]
-are measurable in $x$ by parameterized integration, and converge to $\norm{\nu_x}_2^2$ by the $L^2$ approximate-identity theorem. This justifies the expectation of that norm also in the terminal case $\ell'=0$. Conditionally on $X_{I'}=x$, the Cauchy--Schwarz inequality and Lemma~\ref{lem:fourier}(a) in $\R^H$ give
+are measurable in $x$ by parameterized integration, and converge to $\norm{\nu_x}_2^2$ by the approximate identity theorem in $L^2$. This justifies the expectation of that norm also in the terminal case $\ell'=0$. Conditionally on $X_{I'}=x$, the Cauchy--Schwarz inequality and Lemma~\ref{lem:fourier}(a) in $\R^H$ give
 \[
 \Bigl\lvert\int\widehat a\bigl(2t(A_{H,I'}x+y)\bigr)\nu_x(y)\dd y\Bigr\rvert^2\le\frac{(2\pi)^k\norm a_2^2}{(2\abs t)^k}\norm{\nu_x}_2^2\le\Bigl(\frac\pi{\abs t}\Bigr)^k\norm{\nu_x}_2^2 .
 \]
@@ -693,7 +701,11 @@ The author was supported in part by the European Research Council (ERC) under th
 
 \section*{Data and code availability}
 
-The repository \url{https://github.com/yspennstate/quadratic-form-five-eigenvalues} holds this paper and four programs. One verifies every numerical constant of the paper in 50-digit arithmetic; the others test the main steps on random matrices. The proofs do not depend on the programs except for the arithmetic of the constants.
+This paper and four programs are kept in the repository
+\begin{center}
+\url{https://github.com/yspennstate/quadratic-form-five-eigenvalues}.
+\end{center}
+One verifies every numerical constant of the paper in 50-digit arithmetic; the others test the main steps on random matrices. The proofs do not depend on the programs except for the arithmetic of the constants.
 
 \section*{Declaration of competing interest}
 
