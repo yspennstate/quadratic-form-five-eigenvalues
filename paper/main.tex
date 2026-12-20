@@ -5,7 +5,7 @@
 \usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage{microtype,booktabs}
 \usepackage[hidelinks]{hyperref}
-\hypersetup{pdftitle={Quadratic forms with five large singular values have bounded densities}}
+\hypersetup{pdftitle={Quadratic forms with five large singular values have bounded densities},pdfauthor={Yitzchak Shmalo}}
 
 \numberwithin{equation}{section}
 \newtheorem{theorem}{Theorem}[section]
@@ -34,6 +34,8 @@
 
 \title{Quadratic forms with five large singular values have bounded densities}
 \author{Yitzchak Shmalo}
+\address{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Work done while in research partnership with Axia (BRAG Research Partnership).}
+\email{yitzchak.shmalo@mail.huji.ac.il}
 \date{October 2026}
 
 \begin{document}
@@ -654,6 +656,52 @@ The scaling in the proof of Theorem~\ref{thm:main} turns Proposition~\ref{prop:h
 \begin{remark}
 The number five is used only in the case without pivots, through Proposition~\ref{prop:signs} with $m=3$; the diagonal pivot uses four large eigenvalues of $A$ and the pair cases use three. Four eigenvalues without pivots need not give a third large singular value in any off-diagonal block. Let $N>256$, let $w\in\R^N$ have all entries equal to $N^{-1/2}$, and let $A$ be the direct sum of two copies of the $(N+1)\times(N+1)$ matrix $\begin{pmatrix}0&w^T\\w&0\end{pmatrix}$. Its nonzero eigenvalues are $1,1,-1,-1$, its diagonal vanishes and every principal $2\times2$ minor has modulus at most $1/N<\zeta$, so $A$ has no pivot. For every partition $[n]=I\sqcup J$ the part of each copy in $A_{I,J}$ lies in a single row or a single column, namely that of the centre of the copy, so $A_{I,J}$ has rank at most two and $E_3(A_{I,J})=0$.
 \end{remark}
+
+\section*{Notation}
+
+\begin{center}
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Symbol & Meaning \\
+\midrule
+$X=(X_1,\dots,X_n)$ & independent real random variables; $X_i$ has density $f_i\le K$ \\
+$Q=X^TAX+b^TX+c$ & the quadratic polynomial, with $A$ real symmetric, $b\in\R^n$, $c\in\R$ \\
+$p_Q$ & the density of $Q$ \\
+$s_k(T)$ & the $k$-th largest singular value of the matrix $T$, padded with zeros \\
+$N_A(t)$ & the number of eigenvalues of $A$ of modulus at least $t$ \\
+$\norm T$, $\norm T_F$ & the operator norm and the Frobenius norm \\
+$\widehat f$ & the Fourier transform $\int e^{i\xi\cdot x}f(x)\dd x$ \\
+$\phi_Z$, $\psi_i$ & the characteristic functions of $Z$ and of $X_i$ \\
+$\logp u$ & $\max(0,\log u)$ \\
+$[n]=I\sqcup J$ & a partition of the index set \\
+$A_{S,T}$ & the submatrix of $A$ with rows in $S$ and columns in $T$ \\
+$M=A_{I,J}$, $m_i$, $M_T$ & an off-diagonal block, its rows, and its rows indexed by $T$ \\
+$\Theta(T)$ & $\det(M_TM_T^T)$ for $T\subset I$ \\
+$E_\ell(M)$ & the crossing volume $\sum_{\abs T=\ell}\Theta(T)=e_\ell(MM^T)$ \\
+$\Theta_\ell(H)$ & the sum of $\Theta(T)$ over $H\subset T\subset I$ with $\abs T=\ell$ \\
+$e_\ell$ & the $\ell$-th elementary symmetric function of the eigenvalues \\
+$\omega(m)$ & $m^m/m!$, with $\omega(0)=1$ \\
+$\eta$, $\zeta$ & the pivot thresholds $1/12$ and $1/256$ (Definition~\ref{def:pivot}) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section*{Funding}
+
+The author was supported in part by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation programme (grant agreement No.~101041711), by the Simons Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, by Heights Labs, by Convex Nexus Capital, by the Israel Science Foundation (grant number 2258/19), by the Israel Science Foundation (ISF Grant 4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits program (credit 530550103).
+
+\section*{Data and code availability}
+
+The repository \url{https://github.com/yspennstate/quadratic-form-five-eigenvalues} holds this paper and four programs. One verifies every numerical constant of the paper in 50-digit arithmetic; the others test the main steps on random matrices. The proofs do not depend on the programs except for the arithmetic of the constants.
+
+\section*{Declaration of competing interest}
+
+The author holds equity in Heights Labs and in Convex Nexus Capital and has a management role at Convex Nexus Capital. Both entities are included in the funding declaration above.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+
+The author directed a group of AI agents, OpenAI Codex and ChatGPT and Anthropic Claude, working through the Brain framework. The agents first settled the case of a form that separates into independent blocks and gave the examples showing that one or two large eigenvalues do not suffice. They then proved a bound under nine large eigenvalues, and reduced nine to five by the random sign argument of Section~\ref{sec:signs}. The decay estimate of Theorem~\ref{thm:decay} rests on the geometric Brascamp--Lieb inequality of Ball~\cite{Ball} and Barthe~\cite{Barthe}; the results quoted from the literature are those of the authors cited. ChatGPT wrote the manuscript, and further agents read it independently; their objections were answered in the text. Parts of the argument were formalized in the Lean proof assistant. The formalization is not complete, and the proofs given here do not rely on it. These were internal checks, not peer review. The author stands behind every mathematical claim and citation and assumes full responsibility for the paper.
 
 \begin{thebibliography}{99}
 
