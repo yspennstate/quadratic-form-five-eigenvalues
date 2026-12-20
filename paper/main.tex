@@ -36,7 +36,7 @@
 \author{Yitzchak Shmalo}
 \address{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Work done while in research partnership with Axia (BRAG Research Partnership).}
 \email{yitzchak.shmalo@mail.huji.ac.il}
-\date{December 2026}
+\date{September 2026; revised December 2026}
 
 \begin{document}
 
@@ -62,7 +62,7 @@ Let $X_1,\dots,X_n$ be independent real random variables with densities bounded 
 Equivalently, $\PP(Q\in J)\le 270\,K^2\abs J/s$ for every interval $J\subset\R$.
 \end{theorem}
 
-The bound does not depend on $n$, on the other eigenvalues or the signature of $A$, or on $b$ and $c$, and the laws of the $X_i$ need not be identical, smooth, compactly supported or have moments. The factor $K^2/s$ is forced by scaling. One or two large eigenvalues are not enough: for $X_1,X_2$ uniform on $[0,1]$, $X_1^2$ has density $(2\sqrt y)^{-1}$ on $(0,1)$ and $X_1^2-X_2^2=(X_1-X_2)(X_1+X_2)$ has a density with a logarithmic singularity at $0$, whatever constant multiplies $A$. The present argument does not settle whether three or four eigenvalues of modulus at least $s$ always give a bound $CK^2/s$ with an absolute constant $C$. Throughout, density bounds and $\norm{p_Q}_\infty$ refer to essential bounds with respect to Lebesgue measure; continuity is asserted only where proved.
+The bound does not depend on $n$, on the other eigenvalues or the signature of $A$, or on $b$ and $c$, and the laws of the $X_i$ need not be identical, smooth, compactly supported or have moments. The factor $K^2/s$ is forced by scaling. One or two large eigenvalues are not enough: for $X_1,X_2$ uniform on $[0,1]$, $X_1^2$ has density $(2\sqrt y)^{-1}$ on $(0,1)$ and $X_1^2-X_2^2=(X_1-X_2)(X_1+X_2)$ has a density with a logarithmic singularity at $0$, whatever constant multiplies $A$. Sodin and the author~\cite{SS} combine Theorem~\ref{thm:decay} (their \cite[Lemma~2.4]{SS}) with a further reduction and show that three eigenvalues of modulus at least $s$ give a bound $CK^2/s$ with an absolute constant $C$, and that three is optimal. The present paper gives a self-contained proof under five large eigenvalues with the explicit constant $270$. Throughout, density bounds and $\norm{p_Q}_\infty$ refer to essential bounds with respect to Lebesgue measure; continuity is asserted only where proved.
 
 \subsection*{Outline}
 After scaling, $K=s=1$. With $\eta=1/12$ and $\zeta=1/256$, a pivot of $A$ is a diagonal entry of modulus at least $\eta$ or a principal $2\times2$ minor of modulus at least $\zeta$. If $A$ has a pivot, we condition on the coordinates outside it. For a diagonal or indefinite pair pivot, the conditional density admits a square-root or logarithmic upper envelope centered at a random critical value; a definite pair gives a bounded density directly. The critical value is a quadratic polynomial in the other coordinates whose matrix is the Schur complement of the pivot, with at least four eigenvalues of modulus at least one after a diagonal pivot and at least three after a pair. The envelopes are controlled by a negative half moment under three large eigenvalues (Proposition~\ref{prop:halfpotential}) and a logarithmic moment (Lemma~\ref{lem:concentration}).
@@ -750,6 +750,8 @@ The author directed a group of AI agents, OpenAI Codex and ChatGPT and Anthropic
 \bibitem{Rogozin} B.~A.~Rogozin, \emph{An estimate for the maximum of the convolution of bounded densities}, Theory Probab. Appl. 32 (1987), 48--56.
 
 \bibitem{RV} M.~Rudelson and R.~Vershynin, \emph{Small ball probabilities for linear images of high-dimensional distributions}, Int. Math. Res. Not. IMRN 2015, no.~19, 9594--9617.
+
+\bibitem{SS} Y.~Shmalo and S.~Sodin, \emph{On the density of quadratic forms in independent random variables}, preprint, 2026, doi:10.5281/zenodo.25173866.
 
 \bibitem{V} R.~Vershynin, \emph{Invertibility of symmetric random matrices}, Random Structures Algorithms 44 (2014), no.~2, 135--182.
 
