@@ -1,5 +1,7 @@
 # Quadratic forms with five large singular values have bounded densities
 
+Zenodo: [doi:10.5281/zenodo.25627179](https://doi.org/10.5281/zenodo.25627179) (all versions).
+
 Yitzchak Shmalo
 
 Let $X_1,\dots,X_n$ be independent real random variables with densities bounded by $K$, and let
